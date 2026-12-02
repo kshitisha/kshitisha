@@ -1,14 +1,14 @@
 {
   "username": "kshitisha",
-  "fetched": "2026-11-30",
-  "total": 338,
+  "fetched": "2026-12-02",
+  "total": 339,
   "best_day": {
     "date": "2026-08-02",
     "count": 4,
     "level": 4
   },
   "current_streak": 0,
-  "longest_streak": 121,
+  "longest_streak": 122,
   "days": [
     {
       "date": "2025-11-30",
@@ -1837,6 +1837,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
